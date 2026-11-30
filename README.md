@@ -15,8 +15,11 @@ Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 <img width="625" height="50" alt="image" src="https://github.com/user-attachments/assets/65034a51-5642-46ac-940a-f7ee975cea9c" />
 
 ## Design / RTL Program
+<img width="1600" height="895" alt="image" src="https://github.com/user-attachments/assets/6d9038b8-c0a0-4d2c-8b9b-72cf96e193d7" />
+
 
 ## Testbench Program
+<img width="1600" height="870" alt="WhatsApp Image 2026-11-30 at 10 00 35 AM (1)" src="https://github.com/user-attachments/assets/3b88798e-c6f1-4be0-b09c-51c3fe0aa26a" />
 
 
 
@@ -79,6 +82,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 **## Output**
 
+<img width="1600" height="874" alt="WhatsApp Image 2026-11-30 at 10 00 35 AM (2)" src="https://github.com/user-attachments/assets/4fa1b8d8-e882-4a6c-b3f0-056c0d9de164" />
 
 ## Viva-Voce Questions
 
